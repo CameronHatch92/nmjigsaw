@@ -141,6 +141,14 @@ const events: PuzzleEvent[] = [
       'https://www.cabq.gov/seniors/events/intergenerational-puzzle-palooza-competition',
     logoName: 'albuquerque',
   },
+  {
+    title: 'Super Saturday Mini Tourney #8',
+    startsAt: new Date('2027-01-30T16:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'speedPuzzling',
+    registrationLink: 'https://www.speedpuzzling.com/super.html#/',
+  },
 ]
 
 export default events
