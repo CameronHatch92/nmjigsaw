@@ -149,6 +149,15 @@ const events: PuzzleEvent[] = [
     logoName: 'speedPuzzling',
     registrationLink: 'https://www.speedpuzzling.com/super.html#/',
   },
+  {
+    title: 'Puzzles and Pints: Speed Puzzling Competition',
+    startsAt: new Date('2027-01-09T19:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'canteen',
+    registrationLink:
+      'https://runsignup.com/TicketEvent/taproompuzzlesandpints',
+  },
 ]
 
 export default events
