@@ -158,6 +158,78 @@ const events: PuzzleEvent[] = [
     registrationLink:
       'https://runsignup.com/TicketEvent/taproompuzzlesandpints',
   },
+  {
+    title: 'Puzzle Challenge - WEST',
+    startsAt: new Date('2027-01-07T01:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'sliceAndDice',
+    infoLink:
+      'https://sliceanddicepizzeria.com/event/puzzle-challenge-west/2027-01-06/',
+  },
+  {
+    title: 'Puzzle Challenge - EAST',
+    startsAt: new Date('2027-01-14T01:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'sliceAndDice',
+    infoLink:
+      'https://sliceanddicepizzeria.com/event/puzzle-challenge-east/2027-01-13/',
+  },
+  {
+    title: 'Puzzle Challenge - WEST',
+    startsAt: new Date('2027-02-04T01:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'sliceAndDice',
+    infoLink:
+      'https://sliceanddicepizzeria.com/event/puzzle-challenge-west/2027-02-03/',
+  },
+  {
+    title: 'Puzzle Challenge - EAST',
+    startsAt: new Date('2027-02-11T01:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'sliceAndDice',
+    infoLink:
+      'https://sliceanddicepizzeria.com/event/puzzle-challenge-east/2027-02-10/',
+  },
+  {
+    title: 'Puzzle Challenge - WEST',
+    startsAt: new Date('2027-03-04T01:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'sliceAndDice',
+    infoLink:
+      'https://sliceanddicepizzeria.com/event/puzzle-challenge-west/2027-03-03/',
+  },
+  {
+    title: 'Puzzle Challenge - EAST',
+    startsAt: new Date('2027-03-11T01:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'sliceAndDice',
+    infoLink:
+      'https://sliceanddicepizzeria.com/event/puzzle-challenge-east/2027-03-10/',
+  },
+  {
+    title: 'Puzzle Challenge - WEST',
+    startsAt: new Date('2027-04-08T00:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'sliceAndDice',
+    infoLink:
+      'https://sliceanddicepizzeria.com/event/puzzle-challenge-west/2027-04-07/',
+  },
+  {
+    title: 'Puzzle Challenge - EAST',
+    startsAt: new Date('2027-04-15T00:00:00.000Z'),
+    city: 'Albuquerque',
+    types: ['speed'],
+    logoName: 'sliceAndDice',
+    infoLink:
+      'https://sliceanddicepizzeria.com/event/puzzle-challenge-east/2027-04-14/',
+  },
 ]
 
 export default events
